@@ -3482,10 +3482,10 @@ button, input, select { font-family: inherit; color: inherit; }
           </div>
 
           <div class="metric-col">
-            <span class="metric-index">02 / M&amp;A・公式発表</span>
+            <span class="metric-index">02 / M&amp;A・2026年2月2日</span>
             <div class="metric-figure">$1.25兆</div>
-            <div class="metric-name">SpaceX × xAI 統合後の企業価値</div>
-            <p class="metric-note">2/2、SpaceX（評価$1兆）がxAI（評価$2,500億）を株式交換で統合した合計額。動いた現金ではない。OpenAIやAnthropicの資金調達は再編とは別の話として、資本の章で分けて扱う。</p>
+            <div class="metric-name">SpaceX × xAI 統合時の評価額</div>
+            <p class="metric-note">2月の統合時はSpaceXが1兆ドル、xAIが2,500億ドル。統合後のSpaceXの時価総額は6月のIPO公開価格で約1.77兆ドル、12月28日時点で約2.1兆ドル。</p>
           </div>
 
           <div class="metric-col">
@@ -4069,7 +4069,7 @@ button, input, select { font-family: inherit; color: inherit; }
             </div>
             <h3>知れば誰もが望むだろう。故に、独占など許されない</h3>
             <p>
-              「巨大資本と閉じた城壁の内側で、選ばれた者だけが頂点を握る」——そんな甘い幻想を最も無慈悲に砕いたのは、夏に押し寄せたオープンウェイトの津波だ。Kimi K3の2.8兆、Qwen3.8-Maxの2.4兆、MITで解き放たれたDeepSeek-V4 Pro、欧州1.05兆のMistral Large 4。動画でもKlingとSeedanceが4K・30秒・物理演算で容赦なく殴り込んできた。
+              「巨大資本と閉じた城壁の内側で、選ばれた者だけが頂点を握る」——そんな甘い幻想を最も無慈悲に砕いたのは、夏に押し寄せたオープンウェイトの津波だ。Kimi K3の2.8兆、Qwen3.8-Maxの2.4兆、MITライセンスで解き放たれたDeepSeek-V4 Pro、欧州1.05兆のMistral Large 4。動画でもKlingとSeedanceが4K・30秒・物理演算で容赦なく殴り込んできた。
             </p>
             <p>
               誰もが同じ力を欲する！ 自分も手にしたいと望む！ だから閉じた玉座など最初から維持できなかったのだ。トークン単価は年率13倍で崩れ落ちたのに、自律エージェントの反復思考は1タスク消費量を50倍、500倍へと膨らませた。安くなればなるほど、人はさらに多くを望み、さらに深く依存する——実に人間らしい結末ではないか。
@@ -4398,7 +4398,7 @@ window.AI_2026_DATA = (function () {
     {
       topic: "④ オープンウェイトの実力",
       before: "商用最上位モデルより1〜2歩遅れる「安価な代替手段」の位置づけ",
-      after: "2.8兆のKimi K3・2.4兆のQwen3.8・1.05兆のMistral・MITのDeepSeek-V4 Proが最前線と互角"
+      after: "2.8兆のKimi K3・2.4兆のQwen3.8・1.05兆のMistral・MITライセンスのDeepSeek-V4 Proが最前線と互角"
     },
     {
       topic: "⑤ 安全性と公開のあり方",
@@ -4499,16 +4499,21 @@ window.AI_2026_DATA = (function () {
       events: [
         {
           date: "2/2",
-          title: "SpaceXがxAIを$2,500億評価で買収統合（企業価値$1.25兆）",
+          title: "SpaceXがxAIを買収、統合時の評価額は計1.25兆ドル",
           org: "SpaceX / xAI",
           factions: ["meta_xai"],
           category: "industry",
           major: true,
-          summary: "全株式交換でSpaceX（$1兆評価）とxAI（$2,500億評価）が統合。地上の電力・冷却制約を超える「衛星太陽光ベースの宇宙AIデータセンター」構想を掲げる。",
-          metrics: ["統合企業価値 $1.25兆", "xAI評価 $2,500億", "宇宙DC構想"],
-          detail: "AI競争がアルゴリズムや半導体にとどまらず、電力・通信衛星・宇宙輸送インフラまで巻き込む超巨大産業再編へ突入したことを象徴した。",
-          source: "SpaceX公式発表（2026年2月2日） / The Guardian",
-          sourceType: "公式発表・報道（直リンク未確認）"
+          summary: "2026年2月2日発表の株式交換では、SpaceXを1兆ドル、xAIを2,500億ドルと評価。地上の電力・冷却制約を超える「衛星太陽光ベースの宇宙AIデータセンター」構想を掲げる。",
+          metrics: ["統合時の評価額 $1.25兆", "xAI評価 $2,500億", "宇宙DC構想"],
+          detail: "AI競争がアルゴリズムや半導体にとどまらず、電力・通信衛星・宇宙輸送インフラまで巻き込む超巨大産業再編へ突入したことを象徴した。統合後のSpaceXの時価総額は、6月11日に決まったIPO公開価格（1株135ドル）で約1.77兆ドル、12月28日の終値で約2.1兆ドルだった。",
+          source: "Reuters / Stock Analysis",
+          sourceType: "報道・市場データ",
+          sourceLinks: [
+            { label: "Reuters（2月の統合）", url: "https://www.investing.com/news/stock-market-news/musks-spacex-to-merge-with-xai-at-combined-valuation-of-125-trillion-bloomberg-news-reports-4480053" },
+            { label: "Reuters（6月のIPO）", url: "https://www.investing.com/news/stock-market-news/musks-spacex-prices-record-75-billion-ipo-at-135-a-share-4738207" },
+            { label: "Stock Analysis（時価総額の推移）", url: "https://stockanalysis.com/stocks/spcx/market-cap/" }
+          ]
         },
         {
           date: "2/5・2/17",
@@ -4918,7 +4923,7 @@ window.AI_2026_DATA = (function () {
       shortTag: "2兆開放",
       keyword: "EU透明性義務適用開始＆2兆級オープン爆発",
       theme: "EU AI法 透明性義務の適用開始と超巨大オープンウェイト爆発",
-      summary: "欧州でEU AI Act第50条の透明性義務が8月2日に適用開始（既存システムの一部には12月2日までの移行期間）。技術面ではQwen3.8-Max（2.4兆）、DeepSeek-V4 Pro（MIT）、GLM-5.3、Meta Muse Glimmerがオープン市場を席巻。",
+      summary: "欧州でEU AI Act第50条の透明性義務が8月2日に適用開始（既存システムの一部には12月2日までの移行期間）。技術面ではQwen3.8-Max（2.4兆）、DeepSeek-V4 Pro（MITライセンス）、GLM-5.3、Meta Muse Glimmerがオープン市場を席巻。",
       events: [
         {
           date: "8/2",
@@ -4952,15 +4957,19 @@ window.AI_2026_DATA = (function () {
         },
         {
           date: "8/13・8/14",
-          title: "「DeepSeek-V4 Pro（MIT）」＆ Zhipu「GLM-5.3」一般公開",
+          title: "「DeepSeek-V4 Pro（MITライセンス）」＆ Zhipu「GLM-5.3」一般公開",
           org: "DeepSeek / Zhipu AI",
           factions: ["open"],
           category: "model",
           major: true,
           summary: "8/13にDeepSeek-V4 ProがMITライセンスで一般公開され、商用最上位級の開発・推論能力を自社サーバー運用可能に。翌8/14にZhipuがサイバー評価強化のGLM-5.3を公開。",
-          metrics: ["MIT完全商用可", "自社ホスト最上位級", "GLM-5.3強化"],
+          metrics: ["MITライセンス（商用利用可）", "自社ホスト最上位級", "GLM-5.3強化"],
           detail: "機密データゆえ外部APIを使えない金融・製造・自治体でも、最高水準のAIをオンプレミスで運用できる環境が整った。",
-          source: "DeepSeek / Zhipu AI"
+          source: "DeepSeek / Zhipu AI",
+          sourceLinks: [
+            { label: "DeepSeek-V4 Pro ライセンス原文", url: "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/LICENSE" },
+            { label: "Zhipu AI" }
+          ]
         },
         {
           date: "8月中〜下旬",
@@ -5438,7 +5447,7 @@ window.AI_2026_DATA = (function () {
       role: "2兆級MoE＆MIT/Apache革命",
       q1: { title: "Qwen 3.5 / Mistral Small 4", desc: "Kimi K2.5、Qwen3.5-397B、Apache 2.0のMistral Small 4で地力強化。" },
       q2: { title: "DeepSeek-V4予告 / GLM-5.2", desc: "1M文脈MoEのV4プレビュー、NVIDIA Nemotron 3 Ultra（550B）登場。" },
-      q3: { title: "Kimi K3 / Qwen 3.8 / V4 Pro", desc: "2.8TのKimi K3、2.4TのQwen3.8-Max、MIT公開DeepSeek-V4 Proが爆発。" },
+      q3: { title: "Kimi K3 / Qwen 3.8 / V4 Pro", desc: "2.8TのKimi K3、2.4TのQwen3.8-Max、MITライセンスで公開されたDeepSeek-V4 Proが爆発。" },
       q4: { title: "Mistral Large 4 → Mistral 5", desc: "欧州1.05T「Le Chonk」、Nemotron連合Mistral 5、V4.1-Flash年末更新。" }
     }
   ];
@@ -5487,7 +5496,7 @@ window.AI_2026_DATA = (function () {
       short: "2兆級MoE＆MIT/Apacheの価格破壊王",
       color: "#f59e0b",
       scores: [92, 93, 90, 99, 80],
-      tagline: "Kimi K3（2.8兆）・Qwen3.8-Max（2.4兆）・DeepSeek-V4 Pro（MIT）が商用牙城を崩す",
+      tagline: "Kimi K3（2.8兆）・Qwen3.8-Max（2.4兆）・DeepSeek-V4 Pro（MITライセンス）が商用牙城を崩す",
       desc: "2026年最大の台風の目。超巨大MoEをオープンウェイトで次々と公開し、さらに単一GPUで動く27BやMITライセンス商用自由モデル、Kling・Seedance・Wan3.0といった世界最強クラスの動画AIまで一斉に席巻した。",
       strength: "商用最上位に肉薄する性能を圧倒的低価格・自社ホスト可能（MIT / Apache 2.0）で提供する破壊力。",
       challenge: "西側諸国のデータ規制・調達制限への対応と、2兆パラメータ級を自社運用するためのハードウェア要件。",
@@ -5750,7 +5759,7 @@ window.AI_2026_DATA = (function () {
       { label: "米ハイパースケーラー年間設備投資（推計）", amount: "$8,000〜9,000億", low: 800, high: 900, note: "Amazon（約$2,200億見込み）・Alphabet・Microsoft・Meta・Oracleの合計推計。" }
     ]},
     { id: "valuation", title: "企業価値（評価額）", caption: "会社につけられた値段。実際に動いた現金ではない。", rows: [
-      { label: "SpaceX × xAI 統合後の企業価値（2/2発表）", amount: "$1.25兆", low: 1250, high: 1250, note: "SpaceX（$1兆）がxAI（$2,500億評価）を全株式交換で統合した合計。宇宙AIデータセンター構想。" },
+      { label: "SpaceX × xAI 統合時の評価額（2026年2月2日発表）", amount: "$1.25兆", low: 1250, high: 1250, note: "統合時の内訳はSpaceXが1兆ドル、xAIが2,500億ドル。統合後のSpaceXの時価総額は6月のIPO公開価格で約1.77兆ドル、12月28日時点で約2.1兆ドル。" },
       { label: "OpenAI 評価額（3/31の調達時）", amount: "$8,520億", low: 852, high: 852, note: "10月には$1.25兆評価での追加調達も模索と報道。" },
       { label: "Anthropic 評価額（2月 Series G時）", amount: "$3,800億", low: 380, high: 380, note: "5月のセカンダリー等で$9,000億圏へ上昇と報道（本表は調達時点の値）。" }
     ]},
@@ -6656,7 +6665,7 @@ window.AI_2026_DATA = (function () {
      ------------------------------------------------------------------------ */
   function renderSourceLinksHtml(sourceText, sourceUrl, sourceLinks, highlightQuery = "") {
     if (Array.isArray(sourceLinks) && sourceLinks.length > 0) {
-      const links = sourceLinks.map((item) =>
+      const links = sourceLinks.map((item) => !item.url ? escapeHtml(item.label) :
         `<a class="inline-source-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.label)}&nbsp;↗</a>`
       ).join(" ／ ");
       return links;
